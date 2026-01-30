@@ -481,6 +481,7 @@ static int bfqg_stats_init(struct bfqg_stats *stats, gfp_t gfp)
 #endif
 
 	return 0;
+
 error:
 	bfqg_stats_exit(stats);
 	return -ENOMEM;
